@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=ArcGlow
+Comment=RGB lighting, cooler screen and fan control
+Exec=@BIN@ gui
+Icon=arcglow
+Categories=Settings;HardwareSettings;
+Keywords=rgb;led;fan;lcd;cooler;lian;corsair;aorus;
+StartupNotify=true

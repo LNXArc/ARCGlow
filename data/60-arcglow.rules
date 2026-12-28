@@ -1,0 +1,12 @@
+# Lets the person logged in at this PC control its lighting without root.
+# Lian Li HydroShift LCD RGB cooler
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="0416", ATTRS{idProduct}=="7399", TAG+="uaccess"
+# Lian Li UNI HUB, UNI FAN AL V2
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="0cf2", ATTRS{idProduct}=="a104", TAG+="uaccess"
+# Logitech G915 X keyboard and G502 X PLUS mouse, on their USB cable
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="046d", ATTRS{idProduct}=="c359", TAG+="uaccess"
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="046d", ATTRS{idProduct}=="c095", TAG+="uaccess"
+# Gigabyte RGB Fusion 2 (ITE IT5711)
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="048d", ATTRS{idProduct}=="5711", TAG+="uaccess"
+# GALAX / KFA2 GeForce RTX 4070 Ti: only the connection that leads to its lighting
+SUBSYSTEM=="i2c-dev", ATTR{name}=="NVIDIA i2c adapter 1 at *", ATTRS{device}=="0x2782", ATTRS{subsystem_device}=="0x17af", TAG+="uaccess"

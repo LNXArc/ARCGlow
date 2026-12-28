@@ -1,0 +1,11 @@
+[Unit]
+Description=ArcGlow lighting, cooler screen and fan control
+
+[Service]
+ExecStart=%h/.local/bin/arcglow daemon
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=25
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,4 @@
+# Only added by: setup-hardware.sh --memory
+# The chipset's SMBus port that the memory slots are wired to
+SUBSYSTEM=="i2c-dev", ATTR{name}=="SMBus PIIX4 adapter port 0*", TAG+="uaccess"
+SUBSYSTEM=="i2c-dev", ATTR{name}=="SMBus I801*", TAG+="uaccess"
