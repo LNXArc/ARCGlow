@@ -34,9 +34,6 @@ If you try it on another system or desktop, please report how it went.
 
 ## Install
 
-If you still have MintGlow, the earlier name of this program: close its window, also in the tray. The installer then
-replaces it and copies your settings and profiles.
-
 Download the newest `arcglow-….tar.gz` from the [releases page](https://github.com/LNXArc/arcglow/releases) and unpack it,
 or get the source with `git clone https://github.com/LNXArc/arcglow.git`.
 
