@@ -25,7 +25,7 @@ an AI writes for it. Without one of these it won't work with ArcGlow.** See "You
 | System | |
 |---|---|
 | Linux Mint 27 (Cinnamon) | Used with all the hardware above |
-| Debian 12 and 13, Ubuntu 22.04 and 24.04 | Version 0.6.0 installed, ran and passed all tests there, with simulated hardware. Not repeated with newer versions |
+| Debian 12 and 13, Ubuntu 22.04 and 24.04 | Installs, runs and passes all tests (version 0.8.0), with simulated hardware |
 | Linux Mint 21 and newer, LMDE 6 and newer, other Ubuntu versions since 22.04 | Should work, not tested |
 | Pop!_OS and others that start without GRUB | Should work, but you have to add the boot option for the memory yourself |
 | Debian 11, Ubuntu 20.04 and older; systems running without systemd | Doesn't work, and the installer says so |
