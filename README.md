@@ -1,6 +1,6 @@
 # ArcGlow
 
-Lighting, cooler screen and fan control for Linux Mint and its relatives, in one window.
+Control lighting for your motherboard, memory, fans, aio and their screens, graphics cards, keyboard, and mice for Linux Mint and its relatives, in one window.
 
 ![The ArcGlow window, with one rainbow effect across all devices](screenshot.png)
 
